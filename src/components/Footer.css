@@ -1,0 +1,159 @@
+.footer {
+  padding: 4rem 2rem 2rem;
+  background: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.footer-container {
+  max-width: 1200px;
+  height: 100px;
+  margin: 0 auto;display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  align-items: start;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer-logo {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.logo-nft {
+  color: var(--text-primary);
+  font-weight: 800;
+}
+
+.logo-me {
+  color: var(--text-primary);
+  font-weight: 400;
+}
+
+.footer-copyright {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: flex;
+  
+  gap: 4rem;
+}
+
+.footer-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--primary-purple);
+}
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.footer::before {
+    content: '';
+    position: absolute;
+    overflow: hidden;
+    top: -100px;
+    left: 65%;
+    width: 1200px;
+    height: 1200px;
+    background: linear-gradient(152.64deg, #DD24E1 0%, #5117F4 100%);
+    border-radius: 50%;
+    opacity: 1;
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(10px);
+  }
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  background: white;
+  color: black;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: var(--primary-purple);
+  border-color: var(--primary-purple);
+  transform: translateY(-3px);
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .footer-social {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 2.5rem 1rem 1.5rem;
+  }
+
+  .footer-logo {
+    font-size: 1.75rem;
+  }
+
+  .footer-copyright {
+    font-size: 0.8rem;
+  }
+
+  .footer-links {
+    gap: 1rem;
+  }
+
+  .footer-link {
+    font-size: 0.9rem;
+  }
+}
+
+
